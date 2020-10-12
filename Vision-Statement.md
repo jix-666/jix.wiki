@@ -1,19 +1,7 @@
 ## **Background**
 
-KU staff and students often want to conduct polls or surveys within KU, or within a unit or organization at KU. The polls or surveys provide input for making decisions, planning events, and learning others’ preferences and ideas, but they aren’t critical (like voting for a representative).
-
-The most common poll/survey questions are multiple-choice, where the poll taker selects a choice from a list of choices.
-
-There are applications for this on the Internet, such as Google Forms and SurveyMonkey, but they all have limitations or unwanted features.
-Google Forms is clumsy and often does not allow a visitor to view and edit a previous submission, and no automatic way to set a start and end date.
-
-SurveyMonkey has limits on free forms, including the number of survey items and the number of responses.
+According to BBC news magazine that studies have consistently shown that out of 10 people, one is lonely. Moreover, a report by the Mental Health Foundation suggests loneliness among young people is increasing and according to healthline.com loneliness might lead to depression these days. This inspired us to write this web application. We believed that helping people find a friend who has mutual interests can solve the modern loneliness problem. Our web helps people who want to join a new community with mutual interests but don't know where to go or where to find, our web solves It by creating a community and gathering people who have this problem or even just want to find something new to do to join a community solve this problem and modern loneliness together. So our web application will emphasize finding friends to join in the event, not just any event attendee. 
 
 ## **Vision**
 
-For the KU community who want to conduct surveys and polls open to the community, and who may wish to specify a date range for the survey or poll; our product is an easy to use web application that provides the ability to submit a choice on poll items, and view or modify one’s choice any time during the polling period. It also allows everyone to see the results of a poll or survey.
-
-## **Additional Detail**
-
-The opening and closing dates for each poll/survey question are optional.
-A question is not visible to web visiters before the opening date, and voting or modifying an existing vote is not allowed after the closing date, but the poll/survey question and results can still be viewed after the closig date.
+For the community who want to conduct events open to the community, our product is an easy-to-use web application that provides the event detail and attendee. It also allows everyone to see and post the event.
