@@ -10,7 +10,7 @@
 
 ## Tasks
 
-All tasks should be recorded on [Project board for Iteration 1](../jix/projects/1).
+All tasks should be recorded on [Project board for Iteration 1](../projects/1).
 
 
 
