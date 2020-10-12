@@ -1,10 +1,10 @@
 # Iteration 1 Plan
 
-**Goal**: make project proposal approved, completed project setup on GitHub with JiX’s Gmail, and models are completed.
+**Goal**: Web app that displays all events and can be searched by categories, completed project setup on GitHub with JiX’s Gmail, and models are completed.
 
 ## Features
 1. Users can see all events.
-2. classify events by categories.
+2. Classify events by categories.
 
 ## Tasks
 All tasks should be recorded on [Project board for Iteration 1](../projects/1).
