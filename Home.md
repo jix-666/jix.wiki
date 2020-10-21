@@ -1,6 +1,6 @@
 # JiX project wiki!
 
-* [[Project proposal]]
+* [[[Project proposal]]](https://docs.google.com/document/d/1xFfaPgIMUXFGIeDvwk4D-pv7skU7g_7FcfdE7mvHmDA/edit)
 * [[Vision Statement]] 
 * [[Requirements]]
 * [[Iteration 1 Plan]]
