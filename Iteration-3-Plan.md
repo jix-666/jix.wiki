@@ -7,7 +7,7 @@
 2. Users can find events by category on the Explore page.
 
 ## Tasks
-All tasks should be recorded on [Project board for Iteration 3](../projects/3).
+All tasks should be recorded on [Project board for Iteration 3](../projects/4).
 
 ## Acceptance Criteria
 1. The application runs display an event by category on the explore page.
