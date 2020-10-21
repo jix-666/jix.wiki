@@ -3,7 +3,7 @@
 **Goal**: Categorized all event posts into each category and implement a reporting system.
 
 ## Features
-1. Users can report inappropriate posts.
+1. Users can report problem and inappropriate posts.
 2. Users can find events by category on the Explore page.
 
 ## Tasks
