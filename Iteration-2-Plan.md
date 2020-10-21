@@ -7,7 +7,7 @@
 1. Users can be posting, listing, editing, deleting.
 
 ## Tasks
-All tasks should be recorded on [Project board for Iteration 2](../projects/2).
+All tasks should be recorded on [Project board for Iteration 2](../projects/3).
 
 ## Acceptance Criteria
 1. The application runs display a list of all events and can be posting listing editing and deleting.
