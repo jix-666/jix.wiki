@@ -12,7 +12,9 @@ All tasks should be recorded on [Project board for Iteration 1](../projects/1).
 ## Acceptance Criteria
 1. The application runs display a list of all events, all events can be searched by categories.
 2. All navigation links work correctly.
-3. All code committed to Github on models, views branch and merged into master.
+3. All code committed to Github on models, views branch, and merged into master.
 
 ## Retrospective
-to be added.
+
+> What have we done?
+> Set up the project Google account and repository on GitHub.
