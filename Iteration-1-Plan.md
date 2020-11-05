@@ -17,4 +17,9 @@ All tasks should be recorded on [Project board for Iteration 1](../projects/1).
 ## Retrospective
 
 * What have we done?
-Set up the project Google account and repository on GitHub.
+1. Set up the project Google account and repository on GitHub.
+2. Finish most of the mockups.
+3. Models are completed.
+* What could be improved?
+1. We are naming branches as views, models, etc. so we should use feature branches instead.
+2. Some commits could have better messages.
