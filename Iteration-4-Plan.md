@@ -14,4 +14,8 @@ All tasks should be recorded on [Project board for Iteration 4](../projects/5).
 3. All code committed to Github on models, views branch, and merged into master.
 
 ## Retrospective
-to be added.
+* What have we done?
+1. Users can sign in by using OAuth.
+* What could be improved?
+1. Some commits could have better messages.
+2. Retrospective is not update week by week so after this week we will update it weekly now.
