@@ -15,4 +15,10 @@ All tasks should be recorded on [Project board for Iteration 2](../projects/3).
 3. All code committed to Github on models, views branch, and merged into master.
 
 ## Retrospective
-to be added.
+* What have we done?
+1. Have a completed static site on the repository.
+2. Able to view, post, delete and edit events.
+3. Able to view and choose categories of events.
+* What could be improved?
+1. We are naming branches as views, models, etc. so we should use feature branches instead.
+2. Some commits could have better messages.
