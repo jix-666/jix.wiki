@@ -22,3 +22,4 @@ All tasks should be recorded on [Project board for Iteration 3](../projects/4).
 * What could be improved?
 1. We are naming branches as views, models, etc. so we should use feature branches instead.
 2. Some commits could have better messages.
+3. No comments and conversation in pull request yet.
