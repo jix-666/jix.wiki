@@ -16,5 +16,5 @@ All tasks should be recorded on [Project board for Iteration 1](../projects/1).
 
 ## Retrospective
 
-> What have we done?
-> Set up the project Google account and repository on GitHub.
+* What have we done?
+Set up the project Google account and repository on GitHub.
