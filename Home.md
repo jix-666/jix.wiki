@@ -4,7 +4,7 @@
 * [Project proposal](https://docs.google.com/document/d/1xFfaPgIMUXFGIeDvwk4D-pv7skU7g_7FcfdE7mvHmDA/edit)
 * [[Vision Statement]] 
 * [[Requirements]]
-* [[Code Procedure]]
+* [[Code Review Procedure]]
 * [[Code Checklist]]
 ### Iteration Plan
 * [[Iteration 1 Plan]]
