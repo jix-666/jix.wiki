@@ -1,8 +1,12 @@
 # JiX project wiki!
 
+### Project document
 * [Project proposal](https://docs.google.com/document/d/1xFfaPgIMUXFGIeDvwk4D-pv7skU7g_7FcfdE7mvHmDA/edit)
 * [[Vision Statement]] 
 * [[Requirements]]
+* [[Code Procedure]]
+* [[Code Review]]
+### Iteration Plan
 * [[Iteration 1 Plan]]
 * [[Iteration 2 Plan]]
 * [[Iteration 3 Plan]]
