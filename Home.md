@@ -5,7 +5,7 @@
 * [[Vision Statement]] 
 * [[Requirements]]
 * [[Code Procedure]]
-* [[Code Review]]
+* [[Code Checklist]]
 ### Iteration Plan
 * [[Iteration 1 Plan]]
 * [[Iteration 2 Plan]]
