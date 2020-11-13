@@ -18,4 +18,4 @@ All tasks should be recorded on [Project board for Iteration 4](../projects/5).
 1. Users can sign in by using OAuth.
 * What could be improved?
 1. Some commits could have better messages.
-2. Retrospective is not update week by week so after this week we will update it weekly now.
+2. Retrospective is not updated week by week so after this week we will update it weekly now.
