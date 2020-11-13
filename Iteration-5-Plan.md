@@ -16,4 +16,9 @@ All tasks should be recorded on [Project board for Iteration 5](../projects/6).
 4. All code committed to Github on models, views branch, and merged into master.
 
 ## Retrospective
-to be added.
+* What have we done?
+1. Users can join the event and show all the users that join the event too.
+2. Implement Travis-CI and codecov to project.
+* What could be improved?
+1. Some commits could have better messages.
+2. Codecov percentage is still low  
