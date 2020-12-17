@@ -19,4 +19,8 @@ All tasks should be recorded on [Project board for Iteration 7](../projects/8).
 5. All code committed to Github on models, views branch, and merged into master.
 
 ## Retrospective
-TBA.
+* What have we done?
+1. Add super-user new feature.
+2. Finish implementing the user's profile.
+* What could be improved?
+1. Some commits could have better messages.
